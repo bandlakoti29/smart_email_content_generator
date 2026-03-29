@@ -1,0 +1,12 @@
+By: Tech Desk
+6 min readNew DelhiUpdated: Mar 29, 2026 09:15 AM IST
+Researchers propose a new framework inspired by how humans and animals adapt, explore, and learn continuously. (Image for representation: FreePik)Researchers propose a new framework inspired by how humans and animals adapt, explore, and learn continuously. (Image for representation: FreePik)
+Make us preferred source on Google
+Print
+Even though artificial intelligence (AI) may have unlocked massive potential, it may have a fundamental problem. Once deployed, they stop learning. While children continuously adapt and learn from their surroundings, modern-day AI models seem to be frozen in time. Needless to say, they require armies of engineers to help them retrain when conditions change. In a new paper, AI researchers offer a radical solution based on how humans and animals learn naturally.
+​​The findings are from the paper, Why AI systems don’t learn and what to do about it: Lessons on autonomous learning from cognitive science (March 17, 2026), by Emmanuel Dupoux, Yann LeCun, and Jitendra Malik, affiliated with FAIR at Meta, NYU, UC Berkeley, and École des Hautes Études en Sciences Sociales respectively.
+
+Consider how toddlers learn: they actively explore, switch seamlessly between observing others and trying things by themselves, and at the same time decide on what deems their attention. In case something does not work, they adjust immediately. On the contrary, modern AI systems are simply incapable of doing this. Instead, they depend on what researchers describe as ‘MLOps’ – massive pipelines where human experts collect data, design training modules, and rebuild models from scratch when they fail in new scenarios.
+
+Also Read | Why AI that says ‘you’re right’ could be dangerous, according to a new study
+According to the paper, this creates significant limitations. In simple words, AI systems that are trained on internet data perform unpredictably when confronted with real-world situations which highly differ from their training. They are unable to adapt to changing environments or learn from their own mistakes. In these models, notably, all the learning occurs offline before they are deployed and are handled entirely by humans.
